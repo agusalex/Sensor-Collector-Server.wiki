@@ -1,7 +1,7 @@
 
-**Triangulación y análisis de comportamiento vehicular y de transeúntes utilizando Probe Request Wireless Frames**
+# Triangulación y análisis de comportamiento vehicular y de transeúntes utilizando Probe Request Wireless Frames
 
-**Abstract**
+## Abstract
 
 Existen múltiples organizaciones, en especial las que proveen el software para
 
@@ -41,7 +41,7 @@ haciendo un análisis de comportamiento, deducir si se trata de transeúntes o
 
 vehículos.
 
-**Introducción**
+## Introducción
 
 Todos los dispositivos móviles, ordenadores personales y dispositivos IOT que
 
@@ -123,7 +123,7 @@ un Beacon Frame . Esto es beneficioso además ya que asegura que ese Access
 
 Point está en rango ya que el cliente pudo recibir su respuesta.
 
-**Implementación**
+## Implementación
 
 Para poder obtener la distancia al a que se encuentra un dispositivo inalámbrico
 
@@ -249,7 +249,7 @@ Request como para poder hacer un seguimiento más exhaustivo.
 
 
 
-**Infraestructura**
+## Infraestructura
 
 Se plantearon distintas alternativas de hardware para poder cubrir el área más
 
@@ -337,7 +337,7 @@ sistema:
 
 ![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image14.png)
 
-**Mediciones realizadas**
+## Mediciones realizadas
 
 Se realizaron mediciones de distancia en el campo de deportes de la UNGS. Para
 
@@ -359,29 +359,20 @@ Al ver la media es más clara aún la curva logarítmica que estábamos buscando
 
 
 
-**Por hacer:**
+## Por hacer:
 
-●
 
-●
+* [INSERTAR MEDICIONES DE ANCHO DE BANDA] (Falta graficar)
 
-●
+* [INSERTAR MEDICIONES DE RANGO] (Listo)
 
-[INSERTAR MEDICIONES DE ANCHO DE BANDA] (Falta graficar)
+* [INSERTAR CAPTURAS DE MAC ADDRESS TRIANGULADAS Y SU
 
-[INSERTAR MEDICIONES DE RANGO] (Listo)
+* DESPLAZAMIENTO EN EL TIEMPO] (por hacer)
 
-[INSERTAR CAPTURAS DE MAC ADDRESS TRIANGULADAS Y SU
+* [INSERTAR TÉCNICAS DE CHANNEL HOPPING] (Fuera de alcance)
 
-DESPLAZAMIENTO EN EL TIEMPO] (por hacer)
+* [INSERTAR CAPTURAS DE MAC ADDRESS CON DISTINTAS
 
-●
-
-●
-
-[INSERTAR TÉCNICAS DE CHANNEL HOPPING] (Fuera de alcance)
-
-[INSERTAR CAPTURAS DE MAC ADDRESS CON DISTINTAS
-
-TÉCNICAS DE CHANNEL HOPPING] (Fuera de alcance)
+* TÉCNICAS DE CHANNEL HOPPING] (Fuera de alcance)
 
