@@ -5,11 +5,9 @@ Un sistema que permita la localización de teléfonos móviles u otros dispositi
 
 # Experimento de Calibración
 
-Para poder establecer que era posible predecir distancia en base a las mediciones de RSSI (Received Signal Strength ) con el hardware/software que queremos usar (ESP/Arduino) realizamos numerosas pruebas de campo donde intentamos comprobar que dichas mediciones fueran reales y no un bug de el script Arduino o problema con el driver del dispositivo. 
+Para poder establecer que era posible predecir distancia en base a las mediciones de RSSI (Received Signal Strength ) con el hardware/software que queremos usar (ESP/Arduino) realizamos numerosas pruebas de campo donde intentamos comprobar que dichas mediciones fueran reales y no un bug de el script Arduino o problema con el driver del dispositivo.
 
-
-![]([https://github.com/agusalex/rssi-filter-profiling-ESP8266/blob/main/data/combined2.png])
-
+![](https://github.com/agusalex/rssi-filter-profiling-ESP8266/raw/main/data/combined2.png)
 
 Luego de probar diferentes scripts y distintas metodologías de experimentación, llegamos a conseguir la siguiente medición que era lo esperado:
 
