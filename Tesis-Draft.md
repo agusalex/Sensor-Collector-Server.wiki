@@ -65,7 +65,7 @@ intentar la conexión se utilizan dos paquetes que cumplen la misma función per
 
 realizan de maneras diferentes: Un paquete de tipo Probe Request y un paquete
 
-Beacon .
+Beacon.
 
 Un Beacon es un tipo de paquete que emiten los Access Point y tiene como
 
@@ -76,6 +76,8 @@ desean. Un Probe Request en cambio es un paquete emitido por un cliente para
 solicitar información acerca de un Access Point en particular o de todos los que se
 
 encuentren disponibles en un canal.
+
+[ ![](images/image10.png) ]
 
 Si un adaptador Wi-Fi se encuentra en modo “promiscuo” ( Sniffer) podrá
 
@@ -205,6 +207,8 @@ con la posibilidad de distinguir rápidamente si una [MAC](https://www.google.co
 
 (randomizada) o global (no randomizada) pudiendo así descartar “el ruido”.
 
+[![](images/image6.png)]
+
 Lo que es aún más alentador es que los dispositivos móviles [ [2](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)[ ](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)] suelen emitir los
 
 paquetes Probe Request en grandes rafagas sin cambiar la [MAC](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)[ ](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)Address incluso
@@ -221,7 +225,8 @@ Lo que es más, sabiendo estos dos datos, es posible predecir que dos MAC
 
 Addresses distintas (randomizadas) sean en verdad pertenecientes al mismo
 
-dispositivo.
+disposítivo.
+[![](images/image8.png)]
 
 De cualquier manera, aunque el dispositivo no randomize, es necesario para poder
 
@@ -275,6 +280,8 @@ además reduce tamaño ya que estos dispositivos son extremadamente pequeños
 
 comparados con otras opciones.
 
+[![](images/image1.png)]
+
 Otra característica interesante es que estos dispositivos soportan la utilización de
 
 redes mesh . Esto es fundamental ya que permite crear infraestructura de red a muy
@@ -298,7 +305,7 @@ escasez de opciones de implementaciones de redes mesh para ESP8266 hemos
 decidido usar Painless Mesh [ [3](https://www.google.com/url?q=https://gitlab.com/painlessMesh/painlessMesh/wikis/home&sa=D&source=editors&ust=1622491371894000&usg=AOvVaw2JHnfSMlglg69eCFbpcSMv)[ ](https://www.google.com/url?q=https://gitlab.com/painlessMesh/painlessMesh/wikis/home&sa=D&source=editors&ust=1622491371894000&usg=AOvVaw2JHnfSMlglg69eCFbpcSMv)].
 
 
-
+[![](images/image13.png)]
 
 
 De esta manera se pueden tener múltiples nodos ( en nuestro caso un nodo va
@@ -325,7 +332,7 @@ sistema:
 
 
 
-
+[ ![](images/image14.png)]
 
 **Mediciones realizadas**
 
@@ -336,7 +343,7 @@ ello se tomaron 200 mediciones cada 4.5 metros y se obtuvieron estos resultados,
 el eje y es decibeles y el eje X es distancia en metros (de 0 a 100 mts).
 
 
-
+[![](images/image5.png "Gráfico")]
 
 
 A continuación se puede ver la media de los decibeles para cada “Step” de
