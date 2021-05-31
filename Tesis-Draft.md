@@ -77,7 +77,7 @@ solicitar información acerca de un Access Point en particular o de todos los qu
 
 encuentren disponibles en un canal.
 
-[ ![](images/image10.png) ]
+[ ![](https://github.com/agusalex/Wireless-Sensor-Tracking/raw/master/images/image1.png) ]
 
 Si un adaptador Wi-Fi se encuentra en modo “promiscuo” ( Sniffer) podrá
 
