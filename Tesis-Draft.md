@@ -77,7 +77,7 @@ solicitar información acerca de un Access Point en particular o de todos los qu
 
 encuentren disponibles en un canal.
 
-[ ![](https://github.com/agusalex/Wireless-Sensor-Tracking/raw/master/images/image1.png) ]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/raw/master/images/image1.png)
 
 Si un adaptador Wi-Fi se encuentra en modo “promiscuo” ( Sniffer) podrá
 
@@ -152,7 +152,7 @@ también sirve para que los Access Points puedan saber la distancia a la que se
 encuentran sus clientes.
 
 
-
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image11.png)
 
 
 Utilizando un Sniffer para recibir los paquetes de tipo Probe Request que se
@@ -164,6 +164,9 @@ distancia a la que se encuentra un cliente desde nuestro Sniffer (caso A). Sin
 embargo, si se tiene más de un Sniffer (B y C) y de cada uno conozco su ubicación
 
 precisa puede entonces estimar la posición geográfica del cliente.
+
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image9.png)
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image3.png)
 
 Entonces, hasta ahora podemos identificar a un dispositivo en particular y si se
 
@@ -207,7 +210,7 @@ con la posibilidad de distinguir rápidamente si una [MAC](https://www.google.co
 
 (randomizada) o global (no randomizada) pudiendo así descartar “el ruido”.
 
-[![](images/image6.png)]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image6.png)
 
 Lo que es aún más alentador es que los dispositivos móviles [ [2](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)[ ](https://www.google.com/url?q=https://frdgr.ch/wp-content/uploads/2015/06/Freudiger15.pdf&sa=D&source=editors&ust=1622491371889000&usg=AOvVaw2u3E2I425dwdbXyEPVD15x)] suelen emitir los
 
@@ -226,7 +229,7 @@ Lo que es más, sabiendo estos dos datos, es posible predecir que dos MAC
 Addresses distintas (randomizadas) sean en verdad pertenecientes al mismo
 
 disposítivo.
-[![](images/image8.png)]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image8.png)
 
 De cualquier manera, aunque el dispositivo no randomize, es necesario para poder
 
@@ -280,7 +283,7 @@ además reduce tamaño ya que estos dispositivos son extremadamente pequeños
 
 comparados con otras opciones.
 
-[![](images/image1.png)]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image1.png)
 
 Otra característica interesante es que estos dispositivos soportan la utilización de
 
@@ -305,7 +308,7 @@ escasez de opciones de implementaciones de redes mesh para ESP8266 hemos
 decidido usar Painless Mesh [ [3](https://www.google.com/url?q=https://gitlab.com/painlessMesh/painlessMesh/wikis/home&sa=D&source=editors&ust=1622491371894000&usg=AOvVaw2JHnfSMlglg69eCFbpcSMv)[ ](https://www.google.com/url?q=https://gitlab.com/painlessMesh/painlessMesh/wikis/home&sa=D&source=editors&ust=1622491371894000&usg=AOvVaw2JHnfSMlglg69eCFbpcSMv)].
 
 
-[![](images/image13.png)]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image13.png)
 
 
 De esta manera se pueden tener múltiples nodos ( en nuestro caso un nodo va
@@ -332,7 +335,7 @@ sistema:
 
 
 
-[ ![](images/image14.png)]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image14.png)
 
 **Mediciones realizadas**
 
@@ -343,7 +346,7 @@ ello se tomaron 200 mediciones cada 4.5 metros y se obtuvieron estos resultados,
 el eje y es decibeles y el eje X es distancia en metros (de 0 a 100 mts).
 
 
-[![](images/image5.png "Gráfico")]
+![](https://github.com/agusalex/Wireless-Sensor-Tracking/blob/master/images/image5.png "Gráfico")
 
 
 A continuación se puede ver la media de los decibeles para cada “Step” de
