@@ -2,6 +2,9 @@
 
 ## Abstract
 
+Ver https://www.leverege.com/iot-ebook/indoor-positioning-foreword
+
+
 Existen múltiples organizaciones, en especial las que proveen el software para
 
 dispositivos móviles, que para poder ofrecer servicios de tráfico estimando la
